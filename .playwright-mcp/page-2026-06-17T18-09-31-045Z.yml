@@ -1,0 +1,55 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Claude" [ref=e9] [cursor=pointer]:
+            - /url: https://claude.ai
+            - img "Claude" [ref=e10]
+          - generic [ref=e12]: O conteúdo é gerado pelo usuário e não verificado.
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - button "Copiar link" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Report" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+        - button "Personalizar" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Personalizar
+    - iframe [active] [ref=e36]:
+      - generic [ref=f1e1]:
+        - alert [ref=f1e2]
+        - iframe [active] [ref=f1e5]:
+          - generic [ref=f4e100]:
+            - banner [ref=f4e101]:
+              - generic [ref=f4e102]:
+                - generic [ref=f4e103]: 脉
+                - generic [ref=f4e104]:
+                  - generic [ref=f4e105]: Teste Avaliação
+                  - generic [ref=f4e106]: Histórico de leituras
+              - button "Voltar" [ref=f4e108] [cursor=pointer]:
+                - img [ref=f4e109]
+                - text: Voltar
+            - main [ref=f4e111]:
+              - generic [ref=f4e112]:
+                - generic [ref=f4e113]: TA
+                - generic [ref=f4e114]:
+                  - generic [ref=f4e115]: Teste Avaliação
+                  - generic [ref=f4e116]: Sem observações adicionais
+              - generic [ref=f4e117]:
+                - generic [ref=f4e118]: Sessões (0)
+                - button "Nova sessão" [ref=f4e119] [cursor=pointer]:
+                  - img [ref=f4e120]
+                  - text: Nova sessão
+              - generic [ref=f4e121]:
+                - img [ref=f4e123]
+                - paragraph [ref=f4e125]: Nenhuma sessão registrada
+                - paragraph [ref=f4e126]: Inicie a primeira leitura de pulso para este paciente.
+                - button "Iniciar primeira sessão" [ref=f4e127] [cursor=pointer]:
+                  - img [ref=f4e128]
+                  - text: Iniciar primeira sessão
+  - alert [ref=e38]
+  - iframe [ref=e39]:
+    

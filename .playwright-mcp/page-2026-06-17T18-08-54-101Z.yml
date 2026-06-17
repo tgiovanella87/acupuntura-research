@@ -1,0 +1,70 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Claude" [ref=e9] [cursor=pointer]:
+            - /url: https://claude.ai
+            - img "Claude" [ref=e10]
+          - generic [ref=e12]: O conteúdo é gerado pelo usuário e não verificado.
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - button "Copiar link" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Report" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+        - button "Personalizar" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Personalizar
+    - iframe [active] [ref=e36]:
+      - generic [ref=f1e1]:
+        - alert [ref=f1e2]
+        - iframe [active] [ref=f1e5]:
+          - generic [ref=f4e2]:
+            - generic [ref=f4e29]:
+              - banner [ref=f4e30]:
+                - generic [ref=f4e31]:
+                  - generic [ref=f4e32]: 脉
+                  - generic [ref=f4e33]:
+                    - generic [ref=f4e34]: Diagnóstico de Pulso
+                    - generic [ref=f4e35]: Medicina Tradicional Chinesa
+                - generic [ref=f4e37]:
+                  - generic [ref=f4e38]: "0"
+                  - generic [ref=f4e39]: pacientes
+              - main [ref=f4e40]:
+                - generic [ref=f4e41]:
+                  - generic [ref=f4e42]: Pacientes
+                  - button "Novo paciente" [ref=f4e43] [cursor=pointer]:
+                    - img [ref=f4e44]
+                    - text: Novo paciente
+                - generic [ref=f4e45]:
+                  - img [ref=f4e47]
+                  - paragraph [ref=f4e51]: Nenhum paciente cadastrado
+                  - paragraph [ref=f4e52]: Adicione seu primeiro paciente para começar a registrar as leituras de pulso.
+                  - button "Adicionar primeiro paciente" [ref=f4e53] [cursor=pointer]:
+                    - img [ref=f4e54]
+                    - text: Adicionar primeiro paciente
+            - generic [ref=f4e56]:
+              - generic [ref=f4e57]:
+                - generic [ref=f4e59]: Novo Paciente
+                - button [ref=f4e60] [cursor=pointer]:
+                  - img [ref=f4e61]
+              - generic [ref=f4e64]:
+                - generic [ref=f4e65]: Nome completo
+                - textbox "Nome do paciente" [ref=f4e66]
+              - generic [ref=f4e67]:
+                - generic [ref=f4e68]: Data de nascimento
+                - textbox "dd/mm/aaaa" [ref=f4e69]
+              - generic [ref=f4e70]:
+                - generic [ref=f4e71]: Observações
+                - textbox "Condição principal, histórico..." [ref=f4e72]
+              - generic [ref=f4e73]:
+                - button "Cancelar" [ref=f4e74] [cursor=pointer]
+                - button "Adicionar" [ref=f4e75] [cursor=pointer]:
+                  - img [ref=f4e76]
+                  - text: Adicionar
+  - alert [ref=e38]
+  - iframe [ref=e39]:
+    

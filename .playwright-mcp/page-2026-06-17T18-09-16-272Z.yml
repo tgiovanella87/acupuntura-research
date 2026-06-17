@@ -1,0 +1,46 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Claude" [ref=e9] [cursor=pointer]:
+            - /url: https://claude.ai
+            - img "Claude" [ref=e10]
+          - generic [ref=e12]: O conteúdo é gerado pelo usuário e não verificado.
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - button "Copiar link" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Report" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+        - button "Personalizar" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Personalizar
+    - iframe [active] [ref=e36]:
+      - generic [ref=f1e1]:
+        - alert [ref=f1e2]
+        - iframe [active] [ref=f1e5]:
+          - generic [ref=f4e78]:
+            - banner [ref=f4e79]:
+              - generic [ref=f4e80]:
+                - generic [ref=f4e81]: 脉
+                - generic [ref=f4e82]:
+                  - generic [ref=f4e83]: Diagnóstico de Pulso
+                  - generic [ref=f4e84]: Medicina Tradicional Chinesa
+              - generic [ref=f4e86]:
+                - generic [ref=f4e87]: "1"
+                - generic [ref=f4e88]: pacientes
+            - main [ref=f4e89]:
+              - generic [ref=f4e90]:
+                - generic [ref=f4e91]: Pacientes
+                - button "Novo paciente" [ref=f4e92] [cursor=pointer]:
+                  - img [ref=f4e93]
+                  - text: Novo paciente
+              - generic [ref=f4e97] [cursor=pointer]:
+                - generic [ref=f4e98]: Teste Avaliação
+                - generic [ref=f4e99]: 0 sessões
+  - alert [ref=e38]
+  - iframe [ref=e39]:
+    

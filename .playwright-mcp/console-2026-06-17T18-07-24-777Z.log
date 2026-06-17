@@ -1,0 +1,8 @@
+[    1236ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://claude.ai/sentry?o=1158394&p=4504646202490880:0
+[    2240ms] [ERROR] Unrecognized Content-Security-Policy directive 'webrtc'. @ https://www.claudeusercontent.com/artifact/e687641e-06ce-4692-81a3-c9467d202027?domain=&errorReportingMode=parent&formattedSpreadsheets=true:0
+[    2887ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://claude.ai/sentry?o=1158394&p=4504646202490880:0
+[    2888ms] [ERROR] Failed to load resource: the server responded with a status of 405 () @ https://claude.ai/sentry?o=1158394&p=4504646202490880:0
+[    3807ms] [WARNING] [ARTIFACTS] Received message does not conform to basic message shape, ignoring @ https://assets-proxy.anthropic.com/claude-ai/v1/_next/static/chunks/2789-04d316f973f9410b.js:11
+[    3829ms] [ERROR] Unrecognized Content-Security-Policy directive 'webrtc'. @ https://www.claudeusercontent.com/_next/static/chunks/87c73c54-dd8d81ac9604067c.js:0
+[    3859ms] [ERROR] Unrecognized Content-Security-Policy directive 'webrtc'. @ about:srcdoc:0
+[    5302ms] [WARNING] [Intercom] The App ID in your code snippet has not been set. Set it to your App ID found in settings to complete installation: https://app.intercom.com/a/apps/_/settings/web @ https://js.intercomcdn.com/frame-modern.55305540.js:0

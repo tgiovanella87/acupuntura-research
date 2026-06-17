@@ -1,0 +1,265 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Claude" [ref=e9] [cursor=pointer]:
+            - /url: https://claude.ai
+            - img "Claude" [ref=e10]
+          - generic [ref=e12]: O conteúdo é gerado pelo usuário e não verificado.
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - button "Copiar link" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Report" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+        - button "Personalizar" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Personalizar
+    - iframe [active] [ref=e36]:
+      - generic [ref=f1e1]:
+        - alert [ref=f1e2]
+        - iframe [active] [ref=f1e5]:
+          - generic [ref=f4e2]:
+            - generic [ref=f4e129]:
+              - banner [ref=f4e130]:
+                - generic [ref=f4e131]:
+                  - generic [ref=f4e132]: 脉
+                  - generic [ref=f4e133]:
+                    - generic [ref=f4e134]: Teste Avaliação
+                    - generic [ref=f4e135]: Histórico de leituras
+                - button "Voltar" [ref=f4e137] [cursor=pointer]:
+                  - img [ref=f4e138]
+                  - text: Voltar
+              - main [ref=f4e140]:
+                - generic [ref=f4e141]:
+                  - generic [ref=f4e142]: TA
+                  - generic [ref=f4e143]:
+                    - generic [ref=f4e144]: Teste Avaliação
+                    - generic [ref=f4e145]: Sem observações adicionais
+                - generic [ref=f4e146]:
+                  - generic [ref=f4e147]: Sessões (0)
+                  - button "Nova sessão" [ref=f4e148] [cursor=pointer]:
+                    - img [ref=f4e149]
+                    - text: Nova sessão
+                - generic [ref=f4e150]:
+                  - img [ref=f4e152]
+                  - paragraph [ref=f4e154]: Nenhuma sessão registrada
+                  - paragraph [ref=f4e155]: Inicie a primeira leitura de pulso para este paciente.
+                  - button "Iniciar primeira sessão" [ref=f4e156] [cursor=pointer]:
+                    - img [ref=f4e157]
+                    - text: Iniciar primeira sessão
+            - generic [ref=f4e159]:
+              - generic [ref=f4e160]:
+                - generic [ref=f4e161]:
+                  - generic [ref=f4e162]: Nova Sessão
+                  - generic [ref=f4e163]: Teste Avaliação
+                - button [ref=f4e164] [cursor=pointer]:
+                  - img [ref=f4e165]
+              - generic [ref=f4e168]:
+                - generic [ref=f4e169]: Queixa principal
+                - 'textbox "Ex: dor lombar, insônia, ansiedade..." [ref=f4e170]'
+              - separator [ref=f4e171]
+              - paragraph [ref=f4e172]: 脉诊 · Leitura de pulso
+              - generic [ref=f4e173]: Punho Esquerdo — Yin
+              - generic [ref=f4e175]:
+                - generic [ref=f4e176]:
+                  - generic [ref=f4e177]:
+                    - generic [ref=f4e178]: Cun Esq.
+                    - generic [ref=f4e179]: Coração · Int. Delgado · Fogo
+                  - generic [ref=f4e180]: 寸
+                - generic [ref=f4e181]: Nível de Qi
+                - generic [ref=f4e182]:
+                  - slider [ref=f4e183] [cursor=pointer]: "5"
+                  - generic [ref=f4e184]: "5"
+                - generic [ref=f4e185]: Fluxo energético
+                - generic [ref=f4e186]:
+                  - button "Deficiente" [ref=f4e187] [cursor=pointer]
+                  - button "Normal" [ref=f4e188] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e189] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e190] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e191] [cursor=pointer]
+                - generic [ref=f4e192]: Qualidade do pulso
+                - generic [ref=f4e193]:
+                  - button "Flutuante" [ref=f4e194] [cursor=pointer]
+                  - button "Afundante" [ref=f4e195] [cursor=pointer]
+                  - button "Lento" [ref=f4e196] [cursor=pointer]
+                  - button "Rápido" [ref=f4e197] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e198] [cursor=pointer]
+                  - button "Áspero" [ref=f4e199] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e200] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e201] [cursor=pointer]
+                  - button "Cheio" [ref=f4e202] [cursor=pointer]
+                  - button "Vazio" [ref=f4e203] [cursor=pointer]
+                  - button "Apertado" [ref=f4e204] [cursor=pointer]
+                  - button "Fraco" [ref=f4e205] [cursor=pointer]
+              - generic [ref=f4e206]:
+                - generic [ref=f4e207]:
+                  - generic [ref=f4e208]:
+                    - generic [ref=f4e209]: Guan Esq.
+                    - generic [ref=f4e210]: Fígado · Ves. Biliar · Madeira
+                  - generic [ref=f4e211]: 关
+                - generic [ref=f4e212]: Nível de Qi
+                - generic [ref=f4e213]:
+                  - slider [ref=f4e214] [cursor=pointer]: "5"
+                  - generic [ref=f4e215]: "5"
+                - generic [ref=f4e216]: Fluxo energético
+                - generic [ref=f4e217]:
+                  - button "Deficiente" [ref=f4e218] [cursor=pointer]
+                  - button "Normal" [ref=f4e219] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e220] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e221] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e222] [cursor=pointer]
+                - generic [ref=f4e223]: Qualidade do pulso
+                - generic [ref=f4e224]:
+                  - button "Flutuante" [ref=f4e225] [cursor=pointer]
+                  - button "Afundante" [ref=f4e226] [cursor=pointer]
+                  - button "Lento" [ref=f4e227] [cursor=pointer]
+                  - button "Rápido" [ref=f4e228] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e229] [cursor=pointer]
+                  - button "Áspero" [ref=f4e230] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e231] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e232] [cursor=pointer]
+                  - button "Cheio" [ref=f4e233] [cursor=pointer]
+                  - button "Vazio" [ref=f4e234] [cursor=pointer]
+                  - button "Apertado" [ref=f4e235] [cursor=pointer]
+                  - button "Fraco" [ref=f4e236] [cursor=pointer]
+              - generic [ref=f4e237]:
+                - generic [ref=f4e238]:
+                  - generic [ref=f4e239]:
+                    - generic [ref=f4e240]: Chi Esq.
+                    - generic [ref=f4e241]: Rim · Bexiga · Água
+                  - generic [ref=f4e242]: 尺
+                - generic [ref=f4e243]: Nível de Qi
+                - generic [ref=f4e244]:
+                  - slider [ref=f4e245] [cursor=pointer]: "5"
+                  - generic [ref=f4e246]: "5"
+                - generic [ref=f4e247]: Fluxo energético
+                - generic [ref=f4e248]:
+                  - button "Deficiente" [ref=f4e249] [cursor=pointer]
+                  - button "Normal" [ref=f4e250] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e251] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e252] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e253] [cursor=pointer]
+                - generic [ref=f4e254]: Qualidade do pulso
+                - generic [ref=f4e255]:
+                  - button "Flutuante" [ref=f4e256] [cursor=pointer]
+                  - button "Afundante" [ref=f4e257] [cursor=pointer]
+                  - button "Lento" [ref=f4e258] [cursor=pointer]
+                  - button "Rápido" [ref=f4e259] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e260] [cursor=pointer]
+                  - button "Áspero" [ref=f4e261] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e262] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e263] [cursor=pointer]
+                  - button "Cheio" [ref=f4e264] [cursor=pointer]
+                  - button "Vazio" [ref=f4e265] [cursor=pointer]
+                  - button "Apertado" [ref=f4e266] [cursor=pointer]
+                  - button "Fraco" [ref=f4e267] [cursor=pointer]
+              - generic [ref=f4e268]: Punho Direito — Yang
+              - generic [ref=f4e270]:
+                - generic [ref=f4e271]:
+                  - generic [ref=f4e272]:
+                    - generic [ref=f4e273]: Cun Dir.
+                    - generic [ref=f4e274]: Pulmão · Int. Grosso · Metal
+                  - generic [ref=f4e275]: 寸
+                - generic [ref=f4e276]: Nível de Qi
+                - generic [ref=f4e277]:
+                  - slider [ref=f4e278] [cursor=pointer]: "5"
+                  - generic [ref=f4e279]: "5"
+                - generic [ref=f4e280]: Fluxo energético
+                - generic [ref=f4e281]:
+                  - button "Deficiente" [ref=f4e282] [cursor=pointer]
+                  - button "Normal" [ref=f4e283] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e284] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e285] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e286] [cursor=pointer]
+                - generic [ref=f4e287]: Qualidade do pulso
+                - generic [ref=f4e288]:
+                  - button "Flutuante" [ref=f4e289] [cursor=pointer]
+                  - button "Afundante" [ref=f4e290] [cursor=pointer]
+                  - button "Lento" [ref=f4e291] [cursor=pointer]
+                  - button "Rápido" [ref=f4e292] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e293] [cursor=pointer]
+                  - button "Áspero" [ref=f4e294] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e295] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e296] [cursor=pointer]
+                  - button "Cheio" [ref=f4e297] [cursor=pointer]
+                  - button "Vazio" [ref=f4e298] [cursor=pointer]
+                  - button "Apertado" [ref=f4e299] [cursor=pointer]
+                  - button "Fraco" [ref=f4e300] [cursor=pointer]
+              - generic [ref=f4e301]:
+                - generic [ref=f4e302]:
+                  - generic [ref=f4e303]:
+                    - generic [ref=f4e304]: Guan Dir.
+                    - generic [ref=f4e305]: Baço · Estômago · Terra
+                  - generic [ref=f4e306]: 关
+                - generic [ref=f4e307]: Nível de Qi
+                - generic [ref=f4e308]:
+                  - slider [ref=f4e309] [cursor=pointer]: "5"
+                  - generic [ref=f4e310]: "5"
+                - generic [ref=f4e311]: Fluxo energético
+                - generic [ref=f4e312]:
+                  - button "Deficiente" [ref=f4e313] [cursor=pointer]
+                  - button "Normal" [ref=f4e314] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e315] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e316] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e317] [cursor=pointer]
+                - generic [ref=f4e318]: Qualidade do pulso
+                - generic [ref=f4e319]:
+                  - button "Flutuante" [ref=f4e320] [cursor=pointer]
+                  - button "Afundante" [ref=f4e321] [cursor=pointer]
+                  - button "Lento" [ref=f4e322] [cursor=pointer]
+                  - button "Rápido" [ref=f4e323] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e324] [cursor=pointer]
+                  - button "Áspero" [ref=f4e325] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e326] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e327] [cursor=pointer]
+                  - button "Cheio" [ref=f4e328] [cursor=pointer]
+                  - button "Vazio" [ref=f4e329] [cursor=pointer]
+                  - button "Apertado" [ref=f4e330] [cursor=pointer]
+                  - button "Fraco" [ref=f4e331] [cursor=pointer]
+              - generic [ref=f4e332]:
+                - generic [ref=f4e333]:
+                  - generic [ref=f4e334]:
+                    - generic [ref=f4e335]: Chi Dir.
+                    - generic [ref=f4e336]: Rim · Pericárdio · Água
+                  - generic [ref=f4e337]: 尺
+                - generic [ref=f4e338]: Nível de Qi
+                - generic [ref=f4e339]:
+                  - slider [ref=f4e340] [cursor=pointer]: "5"
+                  - generic [ref=f4e341]: "5"
+                - generic [ref=f4e342]: Fluxo energético
+                - generic [ref=f4e343]:
+                  - button "Deficiente" [ref=f4e344] [cursor=pointer]
+                  - button "Normal" [ref=f4e345] [cursor=pointer]
+                  - button "Excessivo" [ref=f4e346] [cursor=pointer]
+                  - button "Estagnado" [ref=f4e347] [cursor=pointer]
+                  - button "Rebelde" [ref=f4e348] [cursor=pointer]
+                - generic [ref=f4e349]: Qualidade do pulso
+                - generic [ref=f4e350]:
+                  - button "Flutuante" [ref=f4e351] [cursor=pointer]
+                  - button "Afundante" [ref=f4e352] [cursor=pointer]
+                  - button "Lento" [ref=f4e353] [cursor=pointer]
+                  - button "Rápido" [ref=f4e354] [cursor=pointer]
+                  - button "Escorregadio" [ref=f4e355] [cursor=pointer]
+                  - button "Áspero" [ref=f4e356] [cursor=pointer]
+                  - button "Filiforme" [ref=f4e357] [cursor=pointer]
+                  - button "Fibroso" [ref=f4e358] [cursor=pointer]
+                  - button "Cheio" [ref=f4e359] [cursor=pointer]
+                  - button "Vazio" [ref=f4e360] [cursor=pointer]
+                  - button "Apertado" [ref=f4e361] [cursor=pointer]
+                  - button "Fraco" [ref=f4e362] [cursor=pointer]
+              - separator [ref=f4e363]
+              - generic [ref=f4e364]:
+                - generic [ref=f4e365]: Observações clínicas
+                - textbox "Diagnóstico energético, plano de tratamento, pontos utilizados..." [ref=f4e366]
+              - generic [ref=f4e367]:
+                - button "Cancelar" [ref=f4e368] [cursor=pointer]
+                - button "Salvar sessão" [ref=f4e369] [cursor=pointer]:
+                  - img [ref=f4e370]
+                  - text: Salvar sessão
+  - alert [ref=e38]
+  - iframe [ref=e39]:
+    

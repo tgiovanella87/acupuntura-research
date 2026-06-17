@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Prontuário de Acupuntura">
+  <!-- Fundo arredondado em verde-jade, remetendo à medicina oriental -->
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <!-- Símbolo Yin-Yang estilizado -->
+  <g transform="translate(256 256)">
+    <circle r="150" fill="#ffffff"/>
+    <path d="M0 -150 A150 150 0 0 1 0 150 A75 75 0 0 1 0 0 A75 75 0 0 0 0 -150 Z" fill="#0f766e"/>
+    <circle cx="0" cy="-75" r="26" fill="#ffffff"/>
+    <circle cx="0" cy="75" r="26" fill="#0f766e"/>
+  </g>
+  <!-- Agulha de acupuntura cruzando o símbolo -->
+  <g transform="rotate(35 256 256)">
+    <rect x="248" y="70" width="16" height="372" rx="8" fill="#d4a017"/>
+    <circle cx="256" cy="70" r="26" fill="#d4a017"/>
+  </g>
+</svg>

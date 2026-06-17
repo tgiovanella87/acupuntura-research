@@ -1,0 +1,48 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Claude" [ref=e9] [cursor=pointer]:
+            - /url: https://claude.ai
+            - img "Claude" [ref=e10]
+          - generic [ref=e12]: O conteúdo é gerado pelo usuário e não verificado.
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - button "Copiar link" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Report" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+        - button "Personalizar" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Personalizar
+    - iframe [ref=e36]:
+      - generic [active] [ref=f1e1]:
+        - alert [ref=f1e2]
+        - iframe [ref=f1e5]:
+          - generic [ref=f4e3]:
+            - banner [ref=f4e4]:
+              - generic [ref=f4e5]:
+                - generic [ref=f4e6]: 脉
+                - generic [ref=f4e7]:
+                  - generic [ref=f4e8]: Diagnóstico de Pulso
+                  - generic [ref=f4e9]: Medicina Tradicional Chinesa
+              - generic [ref=f4e11]:
+                - generic [ref=f4e12]: "0"
+                - generic [ref=f4e13]: pacientes
+            - main [ref=f4e14]:
+              - generic [ref=f4e15]:
+                - generic [ref=f4e16]: Pacientes
+                - button "Novo paciente" [ref=f4e17] [cursor=pointer]:
+                  - img [ref=f4e18]
+                  - text: Novo paciente
+              - generic [ref=f4e19]:
+                - img [ref=f4e21]
+                - paragraph [ref=f4e25]: Nenhum paciente cadastrado
+                - paragraph [ref=f4e26]: Adicione seu primeiro paciente para começar a registrar as leituras de pulso.
+                - button "Adicionar primeiro paciente" [ref=f4e27] [cursor=pointer]:
+                  - img [ref=f4e28]
+                  - text: Adicionar primeiro paciente
+  - alert [ref=e38]

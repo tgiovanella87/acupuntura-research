@@ -1,0 +1,19 @@
+{
+  "name": "Prontuário de Acupuntura",
+  "short_name": "Acupuntura",
+  "description": "Anotações de atendimentos de acupuntura (MTC) — dados locais no dispositivo.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
